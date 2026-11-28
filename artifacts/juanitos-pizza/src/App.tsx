@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Clock3, MapPin, Menu as MenuIcon, Phone, X } from 'lucide-react';
 import { business, whatsappOrderLink } from './business';
+import { OrderForm } from "@/components/OrderForm";
 
 const navItems = [
   { label: 'Inicio', href: '#inicio' },
@@ -175,7 +176,13 @@ function App() {
           <div className="contact-bottomline"><span>JUANITO'S PIZZA</span><span>BUENAS PIZZAS. BUENOS MOMENTOS.</span></div>
         </section>
       </main>
-
+      
+      <section id="pedir" className="py-16 px-4 bg-muted/40">
+        <div className="container mx-auto">
+          <OrderForm />
+        </div>
+      </section>
+      
       <footer className="site-footer">
         <a href="#inicio" className="brand footer-brand" data-testid="link-footer-brand"><span className="brand-mark">J<span>.</span></span><span className="brand-name">Juanito's <b>Pizza</b></span></a>
         <p>Un buen momento siempre cabe alrededor de una pizza.</p>
