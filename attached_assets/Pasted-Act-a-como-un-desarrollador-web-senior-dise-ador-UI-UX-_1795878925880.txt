@@ -1,0 +1,226 @@
+Actúa como un desarrollador web senior, diseñador UI/UX y especialista en marketing digital para restaurantes. Quiero que desarrolles una página web profesional, moderna, atractiva y completamente funcional para un negocio llamado Juanito's Pizza.
+
+El objetivo principal es crear una presencia digital que permita a los clientes conocer el restaurante, descubrir sus productos, consultar horarios y ubicación, y realizar pedidos fácilmente por WhatsApp o teléfono.
+
+1. Identidad visual y diseño
+
+Diseña una página con una identidad visual inspirada en las mejores pizzerías italianas y restaurantes modernos.
+
+Nombre: Juanito's Pizza.
+
+Estilo: moderno, juvenil, acogedor y profesional.
+
+Colores principales: rojo intenso, amarillo queso, negro y blanco.
+
+Utiliza fotografías atractivas y realistas de pizzas recién horneadas, queso derretido, ingredientes frescos y masas artesanales.
+
+Utiliza tipografías modernas, legibles y con personalidad.
+
+Diseño responsive, optimizado para celulares, tablets y computadoras.
+
+Animaciones sutiles al desplazarse y efectos hover en botones y tarjetas.
+
+Interfaz intuitiva, visualmente atractiva y fácil de navegar.
+
+2. Página principal (Home)
+
+Crear una sección principal impactante (Hero Section) que incluya:
+
+Logotipo o nombre destacado de Juanito's Pizza.
+
+Una fotografía grande y atractiva de una pizza.
+
+Frase principal: "El sabor que siempre se antoja".
+
+Texto secundario: "Disfruta deliciosas pizzas y comparte momentos inolvidables con Juanito's Pizza".
+
+Botón principal: "¡Pide ahora!" que dirija directamente a WhatsApp.
+
+Botón secundario: "Ver ubicación".
+
+Agregar una barra de navegación con:
+
+Inicio.
+
+Nuestro menú.
+
+Nosotros.
+
+Horarios.
+
+Ubicación.
+
+Contacto.
+
+3. Sección de menú
+
+Crear una sección visual para mostrar las pizzas y productos del restaurante.
+
+IMPORTANTE:
+No inventes precios, ingredientes ni productos específicos que no hayan sido proporcionados.
+
+En su lugar:
+
+Utiliza productos de ejemplo claramente identificados como contenido editable.
+
+Diseña tarjetas atractivas con fotografías de pizzas.
+
+Incluye espacio para nombre, descripción, precio y fotografía.
+
+Agrega botones de "Pedir por WhatsApp".
+
+Organiza el menú por categorías para facilitar futuras modificaciones.
+
+El menú debe ser fácil de actualizar posteriormente.
+
+4. Sección Nosotros
+
+Crear una sección que transmita confianza y cercanía con los clientes.
+
+Título: "Bienvenido a Juanito's Pizza".
+
+Texto sugerido:
+"En Juanito's Pizza nos encanta compartir el sabor de una buena pizza. Somos el lugar ideal para disfrutar algo delicioso y compartir buenos momentos. ¡Te esperamos!"
+
+Acompañar esta sección con fotografías de pizzas y una presentación visual atractiva.
+
+5. Horarios de atención
+
+Crear una sección con una tabla o tarjetas modernas que muestren los siguientes horarios:
+
+Lunes: 14:30 a 22:30.
+
+Martes: Cerrado.
+
+Miércoles: 14:30 a 22:30.
+
+Jueves: 14:30 a 22:30.
+
+Viernes: 14:30 a 23:00.
+
+Sábado: 14:30 a 23:00.
+
+Domingo: 14:30 a 23:00.
+
+Resaltar visualmente el día actual y mostrar si el restaurante está abierto o cerrado, utilizando la hora local de Guadalajara, Jalisco.
+
+6. Ubicación
+
+Mostrar los datos del restaurante:
+
+Juanito's Pizza
+
+Dirección:
+Av. Paseo del Chivatillo 832, Villas Terranova, fraccionamiento, 45650 Lomas del Sur, Jalisco, México.
+
+Incluir:
+
+Mapa interactivo de Google Maps con la ubicación.
+
+Botón "Cómo llegar".
+
+Botón para abrir la ubicación en Google Maps.
+
+7. Contacto y pedidos
+
+Mostrar claramente los siguientes datos:
+
+Teléfono: +52 33 4040 6696.
+
+Crear botones funcionales para:
+
+Llamar al restaurante.
+
+Enviar mensaje por WhatsApp.
+
+Realizar un pedido.
+
+Utilizar este enlace de WhatsApp:
+https://wa.me/523340406696
+
+Configurar un mensaje inicial automático:
+"¡Hola! 👋 Quiero realizar un pedido en Juanito's Pizza. ¿Me pueden compartir el menú?"
+
+Los botones deben funcionar correctamente tanto en computadoras como en dispositivos móviles.
+
+8. Elementos adicionales
+
+Agregar:
+
+Botón flotante de WhatsApp siempre visible.
+
+Footer profesional con nombre, teléfono, dirección y horarios.
+
+Enlaces a redes sociales como espacios editables, sin inventar perfiles.
+
+Diseño optimizado para SEO local.
+
+Etiquetas SEO para búsquedas como "Pizza en Lomas del Sur", "Juanito's Pizza" y "Pizzería en Jalisco".
+
+Buen rendimiento y carga rápida.
+
+Accesibilidad y contraste adecuado.
+
+Favicon con temática de pizza.
+
+9. Requisitos técnicos
+
+Desarrolla el proyecto utilizando tecnologías modernas:
+
+React.
+
+TypeScript.
+
+Tailwind CSS.
+
+Componentes reutilizables.
+
+Código limpio y organizado.
+
+Diseño completamente responsive.
+
+Navegación fluida entre secciones.
+
+Optimización de imágenes.
+
+Buenas prácticas de desarrollo web.
+
+Si alguna tecnología no está disponible en el entorno de Replit, utiliza una alternativa compatible.
+
+10. Experiencia de usuario
+
+La página debe estar diseñada principalmente para convertir visitantes en clientes.
+
+Prioridades:
+
+Que el cliente identifique rápidamente que es una pizzería.
+
+Que pueda ver fácilmente el menú.
+
+Que encuentre rápidamente el botón para pedir.
+
+Que pueda contactar por WhatsApp con un solo clic.
+
+Que pueda encontrar fácilmente la dirección y horarios.
+
+11. Instrucciones finales
+
+Construye la página completa, no solamente un prototipo o una imagen.
+
+Implementa todas las secciones.
+
+Asegúrate de que todos los botones y enlaces funcionen.
+
+No dejes enlaces falsos ni botones decorativos sin funcionalidad.
+
+No inventes información comercial.
+
+Incluye contenido de ejemplo editable donde falten datos.
+
+Verifica que el proyecto compile y funcione correctamente en Replit.
+
+Prioriza una apariencia premium, profesional y visualmente impactante.
+
+RESULTADO ESPERADO:
+
+Una página web de restaurante de calidad profesional, con una estética moderna de pizzería, fotografías irresistibles, navegación sencilla y un sistema de contacto y pedidos por WhatsApp que facilite convertir visitantes en clientes de Juanito's Pizza.
