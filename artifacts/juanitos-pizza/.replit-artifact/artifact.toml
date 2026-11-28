@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Juanito's Pizza"
+description = "Sitio web adaptable para que los clientes conozcan Juanito's Pizza, consulten el menú editable, horarios y ubicación, y hagan pedidos por teléfono o WhatsApp."
+version = "1.0.0"
+id = "artifacts/juanitos-pizza"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21858
+
+[services.development]
+run = "pnpm --filter @workspace/juanitos-pizza run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/juanitos-pizza", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/juanitos-pizza/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21858"
+BASE_PATH = "/"
