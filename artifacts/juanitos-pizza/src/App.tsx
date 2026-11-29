@@ -212,6 +212,33 @@ function App() {
       <a className="floating-whatsapp" href={whatsappOrderLink()} target="_blank" rel="noreferrer" aria-label="Pedir por WhatsApp" data-testid="link-floating-whatsapp">
         <span className="wa-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16.02 3.2A12.72 12.72 0 0 0 5.1 22.44L3.4 28.7l6.42-1.68A12.73 12.73 0 1 0 16.02 3.2Zm0 23.17a10.4 10.4 0 0 1-5.3-1.45l-.38-.23-3.81 1 .99-3.72-.25-.39a10.43 10.43 0 1 1 8.75 4.79Zm5.73-7.81c-.31-.16-1.84-.91-2.13-1.02-.29-.1-.5-.15-.71.16-.21.31-.81 1.02-.99 1.23-.18.21-.36.23-.67.08-.31-.16-1.32-.49-2.52-1.56-.93-.83-1.56-1.85-1.74-2.16-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.15-.18.21-.31.31-.52.1-.21.05-.39-.03-.54-.08-.16-.71-1.7-.97-2.33-.26-.61-.52-.53-.71-.54h-.61c-.21 0-.54.08-.83.39-.28.31-1.08 1.05-1.08 2.57s1.1 2.98 1.26 3.19c.15.21 2.16 3.3 5.23 4.63.73.31 1.3.5 1.75.64.74.24 1.41.2 1.94.12.59-.09 1.84-.75 2.1-1.48.26-.73.26-1.36.18-1.49-.08-.13-.28-.2-.59-.36Z" /></svg></span><span className="floating-label">Pide aquí</span>
       </a>
+      {/* Créditos académicos - Práctica */}
+      <div className="mt-10 pt-8 border-t border-current/15 flex flex-col sm:flex-row items-center justify-between gap-6 text-sm">
+        <div className="flex items-center gap-4">
+          <div className="bg-white/95 p-2 rounded-lg shadow-sm shrink-0">
+            <img
+              src="/images/logo_cucei.png"
+              alt="Logo CUCEI - Universidad de Guadalajara"
+              className="h-14 w-auto object-contain"
+              loading="lazy"
+            />
+          </div>
+          <div className="space-y-1 text-center sm:text-left">
+            <p className="font-semibold">
+              Alumno: <span className="font-normal">Diego Maximiliano Llamas Guerrero</span>
+            </p>
+            <p className="font-semibold">
+              Materia: <span className="font-normal">Desarrollo de aplicaciones web en la nube y móviles</span>
+            </p>
+            <p className="font-semibold">
+              Profesor: <span className="font-normal">Zeus Emanuel Gutierrez Cobian</span>
+            </p>
+            <p className="font-semibold">
+              Calendario: <span className="font-normal">2026B</span>
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
