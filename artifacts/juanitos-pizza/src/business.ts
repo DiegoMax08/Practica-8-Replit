@@ -23,18 +23,18 @@ export const business = {
   menuCategories: [
     {
       id: 'category-1',
-      name: 'Categoría editable 1',
-      products: [{ id: 'menu-1', name: 'Nombre editable del producto', description: 'Descripción editable del producto', price: 'Precio editable' }],
+      name: 'Pizza Mediana',
+      products: [{ id: 'menu-1', name: 'Pizza Mediana', description: 'Pizza mediana 6 rebanadas', price: '$129', image: "/images/pizza_mediana.jpg" }],
     },
     {
       id: 'category-2',
-      name: 'Categoría editable 2',
-      products: [{ id: 'menu-2', name: 'Nombre editable del producto', description: 'Descripción editable del producto', price: 'Precio editable' }],
+      name: 'Pizza Grande',
+      products: [{ id: 'menu-2', name: 'Pizza Grande', description: 'Pizza grande 8 rebanadas', price: '$149',  image: "/images/pizza_grande.jpg"  }],
     },
     {
       id: 'category-3',
-      name: 'Categoría editable 3',
-      products: [{ id: 'menu-3', name: 'Nombre editable del producto', description: 'Descripción editable del producto', price: 'Precio editable' }],
+      name: 'Pizza Familiar',
+      products: [{ id: 'menu-3', name: 'Pizza Familiar', description: 'Pizza familiar 12 rebanadas', price: '$199',  image: "/images/pizza_familiar.jpg"  }],
     },
   ],
 };

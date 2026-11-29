@@ -119,7 +119,17 @@ function App() {
           </div>
           <div className="menu-grid">
             {visibleMenuItems.map((item, index) => <article className={`menu-card menu-card-${index + 1}`} key={item.id} data-testid={`card-menu-${item.id}`}>
-              <div className="menu-photo"><img src="/images/pizza-menu.jpg" alt="Fotografía ilustrativa de pizza para el menú editable de Juanito's Pizza" width="1024" height="1024" loading="lazy" data-testid={`img-menu-${item.id}`} /><span className="menu-number">0{index + 1}</span></div>
+              <div className="menu-photo">
+                <img
+                  src={item.image || "/images/pizza-menu.jpg"}
+                  alt={`${item.name} - ${item.description}`}
+                  width="1024"
+                  height="1024"
+                  loading="lazy"
+                  data-testid={`img-menu-${item.id}`}
+                />
+                <span className="menu-number">0{index + 1}</span>
+              </div>
               <div className="menu-card-info">
                 <div><span className="menu-category-label">{item.categoryName}</span><h3 data-testid={`text-menu-name-${item.id}`}>{item.name}</h3><p data-testid={`text-menu-description-${item.id}`}>{item.description}</p></div>
                 <span className="price-placeholder" data-testid={`text-menu-price-${item.id}`}>{item.price}</span>
